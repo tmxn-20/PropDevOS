@@ -69,10 +69,26 @@ Bootstrap's grid system is used to support the responsive layout across differen
 
 
 
-## Features — what you've actually implemented
+## Design Decision
+
+### Navigation Placement 
+
+- I placed the navigation bar on the left hand side of the dashboard to allow users to have constant access to theie Dashboard, Projects and Project Details page. 
+
+This layout allows the navigation to be separate to the main content of the page making it easier for users to move from one page to another.
+
 
 
 ## Technologies Used
+
+### Bootstrap
+
+I used bootstrap 5.3.9 to create a responsive dashboard layout.
+The dashboards uses Bootstraps 12-column grid. On screens 768px wide and above, the navigation occupies three columns and the main content occupies nine. On smaller screens,
+the navigation stacks above the content.
+
+  This project still has a custom CSS which has the #610018 brading colour, navigation hover aqnd keyboard-focus style.
+
 
 
 ## Testing — link to TESTING.md
@@ -85,3 +101,7 @@ Bootstrap's grid system is used to support the responsive layout across differen
 
 
 ## Credits and Acknowledgements
+
+- [Bootstrap](https://getbootstrap.com/) provides the responsive
+  grid and utility classes used throughout the dashboard.
+

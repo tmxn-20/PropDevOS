@@ -51,3 +51,41 @@ layout displayed correctly in Chrome through Live Server.
 **Status:**
 Working through Live Server. The cause of the original
 direct-file stylesheet loading failure remains unconfirmed.
+
+### Bug 2: Incorrect Navigation Colour: 
+
+**Date identified:** 1 December 2026
+
+**Page affected:** index.html and CSS
+
+**Expected result:**
+The navigation should have the burgundy branding colour
+
+**Actual result:**
+A dark background colour on the navigation bar is presented and when the mouse hovers over the navigation the burgundy is presented. However I wanted the burgundy to be the main colour for the navigation 
+
+**Steps to reproduce:**
+
+
+**Investigation:**
+- Check the .sidebar in the the CSS is set to the right colour
+- Check the index.html Bootstrap <nav sidebar=""> element does not contain values that override the desired colour for the navigation. 
+
+
+
+**Status:** Under investigation.
+
+**Confirmed cause:** Not yet confirmed.
+
+**Fix:** Not yet confirmed.
+
+**Retest result:** Pending.
+
+**Resolution/workaround:**
+ 
+
+
+**Retest result:**
+
+
+**Status:**

@@ -1,23 +1,11 @@
-/* Include padding and borders within element widths */
-* {
-    box-sizing: border-box;
-}
-
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
 }
 
-/* Sidebar navigation */
+/* Sidebar appearance */
 .sidebar {
-    width: 220px;
-    height: 100vh;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background-color: #610018;
+    background-color: #81213a;
     color: white;
-    padding: 24px;
 }
 
 .sidebar h2 {
@@ -26,8 +14,7 @@ body {
 }
 
 /* Navigation links */
-.sidebar a {
-    display: block;
+.sidebar .nav-link {
     color: white;
     text-decoration: none;
     padding: 12px;
@@ -35,27 +22,8 @@ body {
     border-radius: 6px;
 }
 
-.sidebar a:hover,
-.sidebar a:focus-visible {
+/* Highlight links when hovered or focused with a keyboard */
+.sidebar .nav-link:hover,
+.sidebar .nav-link:focus-visible {
     background-color: #81213a;
-}
-
-/* Move the page content beside the sidebar */
-.main-content {
-    margin-left: 220px;
-    padding: 32px;
-}
-
-/* Stack the navigation above the content on smaller screens */
-@media (max-width: 600px) {
-    .sidebar {
-        position: static;
-        width: 100%;
-        height: auto;
-    }
-
-    .main-content {
-        margin-left: 0;
-        padding: 20px;
-    }
 }

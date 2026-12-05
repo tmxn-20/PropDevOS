@@ -62,7 +62,9 @@ direct-file stylesheet loading failure remains unconfirmed.
 The navigation should have the burgundy branding colour
 
 **Actual result:**
-A dark background colour on the navigation bar is presented and when the mouse hovers over the navigation the burgundy is presented. However I wanted the burgundy to be the main colour for the navigation 
+A dark background colour on the navigation bar is presented and when the mouse hovers over the navigation the burgundy is presented. However I wanted the burgundy to be the main colour for the navigation.
+
+![Dashboard styled through Live Server](docs/testing/bug-2-before.png)
 
 **Steps to reproduce:**
 
@@ -83,9 +85,13 @@ A dark background colour on the navigation bar is presented and when the mouse h
 
 **Resolution/workaround:**
  
+ - In the index.html Bootstrap <nav sidebar=""> the value bg-dark caused the dark background. this was removed and the #81213a was added. Then to add the darker burgundy colour when it hovers over the navigation, the fx colour #610018 was added to the .sidebar .nav-link:hover, .sidebar .nav-link:focus-visible {
+    background-color: }
 
+![Dashboard styled through Live Server](docs/testing/bug-2-after.png)
 
 **Retest result:**
-
+The dashboard presented the brand colours
 
 **Status:**
+Complete

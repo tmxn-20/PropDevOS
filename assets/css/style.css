@@ -25,5 +25,5 @@ body {
 /* Highlight links when hovered or focused with a keyboard */
 .sidebar .nav-link:hover,
 .sidebar .nav-link:focus-visible {
-    background-color: #81213a;
+    background-color: #610018;
 }

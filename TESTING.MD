@@ -29,13 +29,8 @@ underlined links and no burgundy sidebar.
 - Compared the VS Code preview with the Chrome output.
 - Identified that the Chrome output was not applying the CSS.
 
-**Status:** Under investigation.
 
 **Confirmed cause:** Not yet confirmed.
-
-**Fix:** Not yet confirmed.
-
-**Retest result:** Pending.
 
 **Resolution/workaround:**
  
@@ -62,7 +57,9 @@ direct-file stylesheet loading failure remains unconfirmed.
 The navigation should have the burgundy branding colour
 
 **Actual result:**
-A dark background colour on the navigation bar is presented and when the mouse hovers over the navigation the burgundy is presented. However I wanted the burgundy to be the main colour for the navigation.
+A dark background colour on the navigation bar is presented and when the mouse 
+hovers over the navigation the burgundy is presented. However I wanted the burgundy
+ to be the main colour for the navigation.
 
 ![Dashboard styled through Live Server](docs/testing/bug-2-before.png)
 
@@ -71,21 +68,15 @@ A dark background colour on the navigation bar is presented and when the mouse h
 
 **Investigation:**
 - Check the .sidebar in the the CSS is set to the right colour
-- Check the index.html Bootstrap <nav sidebar=""> element does not contain values that override the desired colour for the navigation. 
-
-
-
-**Status:** Under investigation.
-
-**Confirmed cause:** Not yet confirmed.
-
-**Fix:** Not yet confirmed.
-
-**Retest result:** Pending.
+- Check the index.html Bootstrap <nav sidebar=""> element does not contain 
+values that override the desired colour for the navigation. 
 
 **Resolution/workaround:**
  
- - In the index.html Bootstrap <nav sidebar=""> the value bg-dark caused the dark background. this was removed and the #81213a was added. Then to add the darker burgundy colour when it hovers over the navigation, the fx colour #610018 was added to the .sidebar .nav-link:hover, .sidebar .nav-link:focus-visible {
+ - In the index.html Bootstrap <nav sidebar=""> the value bg-dark caused the dark background. 
+ This was removed and the #81213a was added. Then to add the darker burgundy colour when
+  it hovers over the navigation, the fx colour #610018 was added to the .sidebar .nav-link:hover, 
+  .sidebar .nav-link:focus-visible {
     background-color: }
 
 ![Dashboard styled through Live Server](docs/testing/bug-2-after.png)
@@ -95,3 +86,58 @@ The dashboard presented the brand colours
 
 **Status:**
 Complete
+
+
+### Bug 3: CSS Styling affecting the text of the summary cards
+
+ **Date identified:** 8 December 2026
+
+**Page affected:** index.html and CSS file
+
+**Expected result:**
+
+The dashboard should contain styled figures on the summmary cards. 
+The figure should appear with a bold burgundy text. 
+
+
+**Actual result:**
+
+When viewing the dashboard, the figures within the summary card should contain a 
+bold burgundy font similar to the figure shown on the total estimated GDV.
+However, it shows unstyled font size and colour.
+
+! [Summmary card showing incorrect font colour and size](docs/testing/bug-3-before.png)
+
+**Steps to reproduce:**
+1. Open index.html in the VS Code preview.
+2. Check that the sidebar styling appears.
+3. Open index.html in Chrome.
+4. Compare the appearance in both previews.
+
+**Investigation:**
+- Check the HTML and CSS files contain the same value pair.
+
+
+**Status:** Under investigation.
+
+**Confirmed cause:**
+
+- In the  <p class="summary-value"> </p> section of the total projects and At-risk 
+projects, the word value does no contains an 's'. But on the CSS file .summary-values {
+}, it does contain an 's' which only styled the £200,000 because it was written 
+<p class="summary-values">£200,000</p> containing an 's' in value.
+
+
+**Resolution/workaround:**
+ 
+For the easibility to write the code, i have decided the 's' from the word value on 
+both the HMTL and CSS file
+
+
+**Retest result:**
+
+![Summmary card showing correct styling](docs/testing/bug-3-after.png)
+
+**Status:**
+
+Complete 8/12/26

@@ -73,11 +73,12 @@ Bootstrap's grid system is used to support the responsive layout across differen
 
 ### Navigation Placement 
 
-- I placed the navigation bar on the left hand side of the dashboard to allow users to have constant access to theie Dashboard, Projects and Project Details page. 
+- I placed the navigation bar on the left hand side of the dashboard to allow users to have constant access to their Dashboard, Projects and Project Details page. 
 
 This layout allows the navigation to be separate to the main content of the page making it easier for users to move from one page to another.
 
-
+- I decided to place 4 separate cards using a <div> tag for the summary cards and <section> tag for the current project card.
+Using the <div> tag for the summary cards allows the section to be aranged into the 3 sections side by side, whilst the <section> tag allows me to introduce a new topic. This makes the structure clearer for the users to navigate around the dashboard.
 
 ## Technologies Used
 
@@ -104,4 +105,11 @@ the navigation stacks above the content.
 
 - [Bootstrap](https://getbootstrap.com/) provides the responsive
   grid and utility classes used throughout the dashboard.
+
+- [HTML Geeksforgeeks](https://www.geeksforgeeks.org/html/html-tutorial/) enables further 
+ understanding of the HMTL structure.
+
+ - [W3 Schools](https://www.w3schools.com/htmlcss/) enables further 
+ understanding of the CSS styling.
+
 

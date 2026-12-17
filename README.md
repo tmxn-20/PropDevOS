@@ -80,6 +80,12 @@ This layout allows the navigation to be separate to the main content of the page
 - I decided to place 4 separate cards using a <div> tag for the summary cards and <section> tag for the current project card.
 Using the <div> tag for the summary cards allows the section to be aranged into the 3 sections side by side, whilst the <section> tag allows me to introduce a new topic. This makes the structure clearer for the users to navigate around the dashboard.
 
+
+
+
+
+
+
 ## Technologies Used
 
 ### Bootstrap

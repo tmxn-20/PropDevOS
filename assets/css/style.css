@@ -37,14 +37,16 @@ body {
     min-height: 400px;
 }
 
-/* Styling of the current project card */
-.current-project {
+/* Styling of the to do card */
+.tasks {
     background-color: #dddddd;
     border: 1px;
     border-radius: 12px;
     padding: 24px;
     min-height: 450px;
     margin-top: 32px;
+  display: flex;
+flex-direction: column;
 }
 
 .summary-card h2 {
@@ -57,4 +59,22 @@ body {
     font-weight: bold;
     color: #81213a;
     margin: 0;
+    text-align: center;
+    padding-top: 90px;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+  max-height: 300px;
+overflow-y: auto;
+}
+
+.task-row {
+    display: grid;
+    gap: 8px;
+}
+
+.task-row:has(input:checked) .task-description {
+    text-decoration: line-through;
 }

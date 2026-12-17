@@ -106,7 +106,7 @@ When viewing the dashboard, the figures within the summary card should contain a
 bold burgundy font similar to the figure shown on the total estimated GDV.
 However, it shows unstyled font size and colour.
 
-! [Summmary card showing incorrect font colour and size](docs/testing/bug-3-before.png)
+![Summmary card showing incorrect font colour and size](docs/testing/bug-3-before.png)
 
 **Steps to reproduce:**
 1. Open index.html in the VS Code preview.
@@ -118,7 +118,7 @@ However, it shows unstyled font size and colour.
 - Check the HTML and CSS files contain the same value pair.
 
 
-**Status:** Under investigation.
+**Status:** Complete
 
 **Confirmed cause:**
 

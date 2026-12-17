@@ -158,3 +158,20 @@ appears undearneath the new task button and too far to the right of the page. ??
 
 ![New task button and form card](docs/testing/bug-4-before.png)
 
+**Cause**
+The New Task button and form share the same parent container, so when the form opens, 
+the container can grow and cause the button to stretch with it. 
+Because the parent container is positioned on the right, the form also appears on the right.
+
+**Solution:**
+Removed Flexbox from the tasks-header and applied
+width: fit-content and margin-left: auto to the
+summary element. Used a vertical Flexbox layout
+for the form fields.
+
+**Retest Result**
+![New task button and form card](docs/testing/bug-4-after.png)
+
+**Status:**
+
+Complete 17/12/26

@@ -72,18 +72,20 @@ body {
 /* To-Do heading layout */
 
 .tasks-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    display: flow-root;
 }
 
 .tasks-header h2 {
+    float: left;
     margin: 0;
 }
 
 /* New Task button */
 
 .task-form summary {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
     background-color: #81213a;
     color: white;
     padding: 10px 20px;
@@ -96,5 +98,61 @@ body {
 /* New Task hover effect */
 
 .task-form summary:hover {
+    background-color: #610018;
+}
+
+/* New Task form layout */
+
+#new-task-form {
+    clear: both;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+    max-width: 500px;
+}
+
+/* Form labels */
+
+#new-task-form label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Form input fields */
+
+#new-task-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+    margin-bottom: 10px;
+}
+
+/* Highlight input fields when selected */
+
+#new-task-form input:focus {
+    outline: 2px solid #81213a;
+    outline-offset: 2px;
+}
+
+/* Add Task button */
+
+#new-task-form button {
+    align-self: flex-start;
+    background-color: #81213a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Add Task hover effect */
+
+#new-task-form button:hover {
     background-color: #610018;
 }

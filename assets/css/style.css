@@ -31,50 +31,70 @@ body {
 /* Styling of the sumary cards*/
 .summary-card {
     background-color: #dddddd;
-    border: 1px;
+    border: 1px solid #cccccc;
     border-radius: 12px;
     padding: 24px;
     min-height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
-/* Styling of the to do card */
-.tasks {
-    background-color: #dddddd;
-    border: 1px;
-    border-radius: 12px;
-    padding: 24px;
-    min-height: 450px;
-    margin-top: 32px;
-  display: flex;
-flex-direction: column;
-}
-
+/*Styling the heading of the summmary cards*/
 .summary-card h2 {
-    font-size: 18px;
-    margin-bottom: 16px;
+    font-size: 25px;
+    font-style: bold;
+    margin: 0 0 20px;
 }
 
+/* Styling Value of the summary cards*/
 .summary-value {
     font-size: 36px;
     font-weight: bold;
     color: #81213a;
     margin: 0;
-    text-align: center;
-    padding-top: 90px;
 }
 
-.task-list {
+/* To-Do dashboard card */
+
+.tasks {
+    background-color: #dddddd;
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 450px;
+    margin-top: 32px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* To-Do heading layout */
+
+.tasks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.tasks-header h2 {
+    margin: 0;
+}
+
+/* New Task button */
+
+.task-form summary {
+    background-color: #81213a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
     list-style: none;
-    padding: 0;
-  max-height: 300px;
-overflow-y: auto;
+    font-weight: 600;
 }
 
-.task-row {
-    display: grid;
-    gap: 8px;
-}
+/* New Task hover effect */
 
-.task-row:has(input:checked) .task-description {
-    text-decoration: line-through;
+.task-form summary:hover {
+    background-color: #610018;
 }

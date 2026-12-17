@@ -141,3 +141,20 @@ both the HMTL and CSS file
 **Status:**
 
 Complete 8/12/26
+
+### Bug 4 : Button Appearance and form positioning 
+
+**Date identified:** 17 December 2026
+
+**Page affected:** CSS spage
+
+**Expected result:**
+When the new task button is pressed the button should remain compact in the right top corner.
+When a new task is needed, the form should input field should be underneath the to do heading.
+
+**Actual result:**
+When the new form button is pressed, the button is stretched across the form and the input field 
+appears undearneath the new task button and too far to the right of the page. ??
+
+![New task button and form card](docs/testing/bug-4-before.png)
+

@@ -81,9 +81,27 @@ This layout allows the navigation to be separate to the main content of the page
 Using the <div> tag for the summary cards allows the section to be aranged into the 3 sections side by side, whilst the <section> tag allows me to introduce a new topic. This makes the structure clearer for the users to navigate around the dashboard.
 
 
+### To Do List Cards
 
+The inital design below which just consists of HTML and CSS gave an editable checklist,
+each field contained - Property address
+- Task description
+- Due date
+- Completion checkbox
+- Strike-through functionality
+- Vertical scrolling
 
+![Original T0-DO LIST](docs/design-decisions//todo-version-1.png)
 
+When reviewing the layout of the to do list, I identified limitation that negatively impact
+the user experience:
+- The individual task entry occupied too much space on the dashboard 
+- The user was restricted to a limited number of entries
+- Tasks were not able to be saved so when users open the dashboard again the tasks disappeared
+- The layout  just looked clustered and unprofesional
+
+Overall this layout does not present a clear display. The user of this dashboard requires quick identification of 
+the tasks that are uregently required to take actions, therefore this display is not appropriate for the intended user.
 
 
 ## Technologies Used
@@ -94,7 +112,7 @@ I used bootstrap 5.3.9 to create a responsive dashboard layout.
 The dashboards uses Bootstraps 12-column grid. On screens 768px wide and above, the navigation occupies three columns and the main content occupies nine. On smaller screens,
 the navigation stacks above the content.
 
-  This project still has a custom CSS which has the #610018 brading colour, navigation hover aqnd keyboard-focus style.
+This project still has a custom CSS which has the #610018 brading colour, navigation hover aqnd keyboard-focus style.
 
 
 

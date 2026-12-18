@@ -177,3 +177,40 @@ for the form fields.
 Complete 17/12/26
 
 
+### Bug 5: Adding a hyperlink feature to the at-risk project card 
+
+**Date Identified:** 18th December 2026
+
+**Page affected:** index.html
+
+**Expected result:**
+Adding <a href=""> element onto the at risk project section of the code allows 
+user to just click on the at risk-project card and let them transfer onto the project.html 
+page.
+
+**Actual Result** 
+When the <a href=""> element was adding this changed the whole layout of the index.html page. 
+The block level container containing the to do dashboard and new task button moved to new 
+positions on the page.
+
+![index.html page](docs/testing/bug-5.1-before.png)
+![index.html page](docs/testing/bug-5.2-before.png)
+
+
+**Cause**
+![index.html bug 5 cause](docs/testing/bug-5-cause.png)
+
+From the image it shows that the <a href=""> tag was not closed properly 
+and a closed <div> tag is present without its opening <div> tag. 
+This has changed the structure of the page. 
+
+**Solution:**
+Removed the 2nd closing </div> tag and add the closing </a> after the  
+<p class="summary-value">1</p>.
+
+**Retest Result:**
+
+![index.html with clickable at-risk project card](docs/testing/bug-5-after.png)
+
+**Status:**
+Complete 18/12/26

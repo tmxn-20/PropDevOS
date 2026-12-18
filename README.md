@@ -83,6 +83,8 @@ Using the <div> tag for the summary cards allows the section to be aranged into 
 
 ### To Do List Cards
 
+#### Version 1 - Initial Design
+
 The inital design below which just consists of HTML and CSS gave an editable checklist,
 each field contained - Property address
 - Task description
@@ -103,6 +105,36 @@ the user experience:
 Overall this layout does not present a clear display. The user of this dashboard requires quick identification of 
 the tasks that are uregently required to take actions, therefore this display is not appropriate for the intended user.
 
+#### Version 2 - Revised Design
+
+The revised design shows a collapsable new form which allows users to create individual task when required.
+The form is hidden until the user selects the '+ new task' button displaying the form which reduces the visual clutter
+in the intial design.
+
+The revised to do section has: 
+
+- A collapsible task creation form.
+- Dynamic task creation.
+- A compact task display.
+- Individual completion checkboxes.
+- Strike-through functionality for completed tasks.
+- Automatic clearing of the form after submission.
+- Automatic closing of the form after submission.
+- Vertical scrolling to accommodate multiple tasks.
+
+![Revised T0-DO LIST](docs/design-decisions//todo-version-2.png)
+
+#### Implementation of Javascript and AI assistance
+
+When redesigning the to do section of the dashboard, HTML and CSS could not provide 
+the dynamic task creation and functionality required. So, I included Javascript to this current project. 
+Despite Javascript is beyond the current level of study and primary learning objectives of this project, 
+I wanted to create a dashboard that provided function and realistic user experience. 
+
+Therefore, I used Chatgpt to generate the JavaScript
+code required to retrieve user input, dynamically
+create task entries and display them within the
+To Do List. 
 
 ## Technologies Used
 
@@ -123,6 +155,19 @@ This project still has a custom CSS which has the #610018 brading colour, naviga
 
 ## Future Development — your detailed product roadmap
 
+### To Do List Enhancement
+
+Currently, the to do list presents limitations which can be addressed into the future development of this dashboard.
+
+Limitations:
+- Tasks are temporarily displayed on the dashboard but disappears when it is refreshed.
+- Incomplete tasks which are overdue are not highlighted
+- Being able to delete and edit existing tasks
+- Having a sorting filter by due dates/priority task
+
+In the future whilst developing this project, I would implement a way to enable the users to 
+identify which tasks require prioritising by adding a sorting feature and automatic deadline idenitifcation. 
+
 
 
 ## Credits and Acknowledgements
@@ -136,4 +181,7 @@ This project still has a custom CSS which has the #610018 brading colour, naviga
  - [W3 Schools](https://www.w3schools.com/htmlcss/) enables further 
  understanding of the CSS styling.
 
+ - [Artificial Intelligence – ChatGPT -  Model GPT-6.3 Astra Medium](https://chatgpt.com/)
+used to support the creation of the Javascript code for the to do list [script.js](assets/js/script.js)
 
+- [Javascript] 

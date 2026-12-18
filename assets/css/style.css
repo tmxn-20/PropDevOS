@@ -43,6 +43,11 @@ body {
     text-align: center;
 }
 
+.at-risk-card {
+    text-decoration: none;
+    color: inherit;
+}
+
 /*Styling the heading of the summmary cards*/
 .summary-card h2 {
     font-size: 25px;
@@ -155,4 +160,92 @@ body {
 
 #new-task-form button:hover {
     background-color: #610018;
+}
+
+/* Scrollable task container */
+
+.task-container {
+    margin-top: 24px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* Remove default list styling */
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual task row */
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+}
+
+/* Checkbox appearance */
+
+.task-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #81213a;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Task information layout */
+
+.task-details {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 16px;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+/* Property address */
+
+.task-address {
+    font-weight: bold;
+}
+
+/* Due date */
+
+.task-date {
+    color: #81213a;
+    font-weight: 600;
+    text-align: right;
+}
+
+/* Completed tasks */
+
+.task-item input:checked + .task-details span {
+    text-decoration: line-through;
+    color: #666666;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .task-details {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .task-date {
+        text-align: left;
+    }
+
 }
